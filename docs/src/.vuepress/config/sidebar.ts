@@ -38,14 +38,12 @@ export default sidebar({
       text: category.title,
       link: `/function/${category.id}/`,
       collapsible: true,
-      children: category.sections.map((section) => ({
-        text: section.title,
-        collapsible: false,
-        children: section.items.map((entry) => ({
+      children: category.sections.flatMap((section) =>
+        section.items.map((entry) => ({
           text: entryLabel(entry),
           link: entry.link,
         })),
-      })),
+      ),
     })),
   ],
   '/FAQ': [
