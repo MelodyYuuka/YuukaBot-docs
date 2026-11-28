@@ -6,6 +6,38 @@ icon: clock
 
 ## 更新时间线
 
+### 2026-11-25
+
+- 更新 [MC 猜谜](../function/play/mcdle.md#开始游戏)：
+  - 方块线索调整为可再生性、工具、发光性、完整方块、掉落物、硬度、透明性、创造模式分类、获取方式和加入版本
+  - 生物、方块和物品猜谜都改为**全部线索匹配就算猜中**
+
+### 2026-11-24
+
+- [猜塔卡牌](../function/play/sts_card_guess.md#选择玩法) 新增只猜塔一或塔二的玩法，分别用 `/猜塔一`、`/猜塔二` 开局，每局 7 次机会；混合玩法仍为 8 次机会
+- 更新 [今日猪猪](../function/play/today_pig.md)：新增冰淇淋猪和黑客猪等 **8 只猪猪**，更新图集
+- 补充 [猜宝可梦](../function/play/pokemonle.md#提交猜测) 与 [宝可梦猜剪影](../function/play/pokemon_silhouette.md#提交猜测与提示) 对常见写法和别名的支持
+- 改进 [MC 猜谜](../function/play/mcdle.md#多变种条目)：合并后的题目会标注「多变种」，硬度显示为范围；补充常用别名，调整属性提示
+- 调整 [标签识别](../function/img/img_deeper.md#tag识别) 的结果图
+
+### 2026-11-23
+
+- 以下东方小游戏新增个人战绩查询：
+  - [猜东方角色](../function/touhou/touhou_character_guess.md#我的战绩)、[猜符卡](../function/touhou/touhou_spellcard_guess.md#我的战绩)、[猜剪影、猜 ZUN 绘](../function/touhou/touhou_guess.md#我的战绩)、[原曲认知与知识问答](../function/touhou/touhou_quiz.md#我的战绩)
+- 完善 [原曲认知帮助](../function/touhou/touhou_quiz.md#原曲认知帮助)：补充普通模式四选一、困难模式猜曲名，以及组合多个出题范围的说明
+- 优化 [Wordle](../function/play/wordle.md)、[词影](../function/play/ciying.md)、[数迹](../function/play/numberle.md) 和 [猜谜语](../function/play/riddle.md) 的开局、作答与结束提示
+- 统一 [MC 猜谜](../function/play/mcdle.md#多变种条目) 的部分方块归类
+
+### 2026-11-22
+
+- [MC 猜谜](../function/play/mcdle.md#限定版本上限) 支持指定版本上限，例如 `/猜MC方块 1.20` 或 `/猜MC方块 困难 1.20`
+- 优化 [汉兜](../function/play/handle.md)、[Wordle](../function/play/wordle.md) 的提交猜测、提示和结束说明
+
+### 2026-11-21
+
+- [杀戮尖塔图鉴](../function/query/sts.md) 的查询、搜索和排行等指令也可以省略斜杠，例如 `尖塔查卡 痛击`；主菜单新增猜卡牌入口
+- [东方幻存神签](../function/touhou/touhou_genson_shinju.md#六面骰子) 也可以用 `/抽存幻神签` 抽签
+
 ### 2026-11-20
 
 - 更新 [今日运势](../function/play/today_luck.md)：新增对应吉凶的短评，以及两项「宜」和两项「忌」，不再显示随机符卡
@@ -17,7 +49,7 @@ icon: clock
 
 ### 2026-11-18
 
-- 新增 [尖塔塔罗牌](../function/query/sts.md#抽尖塔罗牌)：
+- 新增 [尖塔塔罗牌](../function/play/tarot.md#抽尖塔罗牌)：
   - 使用 `/抽尖塔罗牌` 从二代的 22 张塔罗牌中等概率抽取一张，展示名称和基础卡面
   - 支持点击的平台可以打开卡牌详情或「再抽一次」；尖塔主菜单、二代菜单和占卜菜单也加入入口
 - 更新 [今日猪猪](../function/play/today_pig.md)：新增牛马猪、写代码猪、侦探猪等 **33 种猪猪**，补充对应图片与解读，并调整猪币的介绍
