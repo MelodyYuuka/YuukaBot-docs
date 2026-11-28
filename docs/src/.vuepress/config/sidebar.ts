@@ -37,6 +37,7 @@ export default sidebar({
     ...functionCategories.map((category) => ({
       text: category.title,
       link: `/function/${category.id}/`,
+      prefix: `/function/${category.id}/`,
       collapsible: true,
       children: category.sections.flatMap((section) =>
         section.items.map((entry) => ({
