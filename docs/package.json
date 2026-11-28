@@ -8,7 +8,8 @@
     "docs:build": "vuepress-vite build src",
     "docs:clean-dev": "vuepress-vite dev src --clean-cache",
     "docs:dev": "vuepress-vite dev src",
-    "docs:update-package": "pnpm dlx vp-update"
+    "docs:update-package": "pnpm dlx vp-update",
+    "docs:check": "node --experimental-strip-types scripts/check-function-docs.mjs"
   },
   "devDependencies": {
     "@vuepress/bundler-vite": "2.0.0-rc.26",

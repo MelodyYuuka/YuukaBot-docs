@@ -47,6 +47,7 @@ jobs:
           cd docs
           pnpm install
           pnpm docs:build
+          pnpm docs:check
 
       - name: Copy const-dist
         run: cp -r const-dist/* docs/src/.vuepress/dist/

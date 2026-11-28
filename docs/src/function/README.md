@@ -1,4 +1,7 @@
 ---
+redirectFrom:
+  - /function/play/
+  - /function/useful/
 description: 想玩点什么呢？猜谜、东方、表情包，还有一些日常小工具，都收在这里啦。挑一个感兴趣的，叫上群友一起试试吧～
 icon: lightbulb
 ---
@@ -9,33 +12,16 @@ icon: lightbulb
 
 不知道从哪个功能开始？先选一个感兴趣的分类，再打开详情页查看指令和示例。页面侧边栏也可以快速查找功能。
 
-## 按用途查找功能
+<span id="按用途查找功能"></span>
+<span id="聊天内菜单"></span>
 
-| 分类 | 可以做什么 | 先试这些功能 |
-| --- | --- | --- |
-| [东方 Project](./touhou/) | 角色与符卡猜谜、原曲认知、音乐和资料查询 | [猜东方角色](./touhou/touhou_character_guess.md)、[猜符卡](./touhou/touhou_spellcard_guess.md)、[查符卡](./touhou/touhou_spellcard.md) |
-| [娱乐与猜谜](./play/) | 与群友合作推理，体验单词、数字和游戏知识猜谜 | [MC 猜谜](./play/mcdle.md)、[Wordle](./play/wordle.md)、[猜宝可梦](./play/pokemonle.md) |
-| [图片功能](./img/) | 编辑图片、制作表情包、查找图片来源 | [图片编辑](./img/img_editor.md)、[表情包制作](./img/img_meme.md)、[图片搜索](./img/img_search.md) |
-| [数据查询](./query/) | 查看游戏资料、账号信息和百科内容 | [Minecraft](./query/minecraft.md)、[Steam](./query/steam.md)、[百科查询](./query/wiki.md) |
-| [实用工具](./useful/) | 天气、翻译、计算和其他日常小工具 | [天气](./useful/weather.md)、[翻译](./useful/translate.md)、[化学配平](./useful/chemical.md) |
-| [管理功能](./admin/) | 查看功能帮助、管理群内服务、绑定跨平台身份 | [功能管理](./admin/plugin_manager.md)、[跨平台绑定](./admin/platform.md) |
+## 按分类查找功能
 
-## 聊天内菜单
+<FunctionCatalog />
 
-不想先翻文档？在聊天里发送 `/菜单` 或 `/帮助`，也可以直接打开分类菜单：
+在聊天里发送 `/菜单` 或 `/帮助` 可以打开主菜单，也可以使用表格里的指令直达分类。支持点击的平台可以从主菜单进入分类，再打开功能帮助。
 
-| 菜单 | 指令 |
-| --- | --- |
-| 东方专区 | `/东方菜单` |
-| 日常生活 | `/日常菜单` |
-| 互动游戏 | `/游戏菜单` |
-| 运势占卜 | `/占卜菜单` |
-| 图片表情 | `/图片菜单` |
-| 休闲娱乐 | `/娱乐菜单` |
-| 资料查询 | `/查询菜单`，也兼容 `/便民菜单` |
-| 管理设置 | `/管理菜单` |
-
-支持点击的平台可以从主菜单直接进入分类，再打开功能详情。
+资料查询也兼容 `/便民菜单`。各功能适用的平台与权限要求，请以详情页为准。
 
 还没有邀请幽幽子？先看[邀请与使用教程](../start/)。
 

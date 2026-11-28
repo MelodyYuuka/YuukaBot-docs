@@ -92,7 +92,7 @@
 
 - 参数：
 
-  - `steamID`： steam64ID，可从 Steam 个人信息页面URL中获取，或点击 [🔑快速获取 Steam64ID](https://link.yunmengdu.cn/steam_redirect)，如果已在 [/steambind](../query/steam.md#steam-绑定) 绑定过账号，则可不填
+  - `steamID`： steam64ID，可从 Steam 个人信息页面URL中获取，或点击 [🔑快速获取 Steam64ID](https://link.yunmengdu.cn/steam_redirect)，如果已在 [/steambind](./steam.md#steam-绑定) 绑定过账号，则可不填
 
 - 详情：
 
@@ -232,5 +232,5 @@
   查找指定角色的百橙语音列表
 
 ::: info
-另见 [百橙塔罗牌](../play/tarot.md)
+另见 [百橙塔罗牌](../fortune/tarot.md)
 :::

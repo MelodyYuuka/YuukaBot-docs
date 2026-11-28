@@ -8,30 +8,30 @@ icon: clock
 
 ### 2026-11-25
 
-- 更新 [MC 猜谜](../function/play/mcdle.md#开始游戏)：
+- 更新 [MC 猜谜](../function/games/mcdle.md#开始游戏)：
   - 方块线索调整为可再生性、工具、发光性、完整方块、掉落物、硬度、透明性、创造模式分类、获取方式和加入版本
   - 生物、方块和物品猜谜都改为**全部线索匹配就算猜中**
 
 ### 2026-11-24
 
-- [猜塔卡牌](../function/play/sts_card_guess.md#选择玩法) 新增只猜塔一或塔二的玩法，分别用 `/猜塔一`、`/猜塔二` 开局，每局 7 次机会；混合玩法仍为 8 次机会
-- 更新 [今日猪猪](../function/play/today_pig.md)：新增冰淇淋猪和黑客猪等 **8 只猪猪**，更新图集
-- 补充 [猜宝可梦](../function/play/pokemonle.md#提交猜测) 与 [宝可梦猜剪影](../function/play/pokemon_silhouette.md#提交猜测与提示) 对常见写法和别名的支持
-- 改进 [MC 猜谜](../function/play/mcdle.md#多变种条目)：合并后的题目会标注「多变种」，硬度显示为范围；补充常用别名，调整属性提示
-- 调整 [标签识别](../function/img/img_deeper.md#tag识别) 的结果图
+- [猜塔卡牌](../function/games/sts_card_guess.md#选择玩法) 新增只猜塔一或塔二的玩法，分别用 `/猜塔一`、`/猜塔二` 开局，每局 7 次机会；混合玩法仍为 8 次机会
+- 更新 [今日猪猪](../function/daily/today_pig.md)：新增冰淇淋猪和黑客猪等 **8 只猪猪**，更新图集
+- 补充 [猜宝可梦](../function/games/pokemonle.md#提交猜测) 与 [宝可梦猜剪影](../function/games/pokemon_silhouette.md#提交猜测与提示) 对常见写法和别名的支持
+- 改进 [MC 猜谜](../function/games/mcdle.md#多变种条目)：合并后的题目会标注「多变种」，硬度显示为范围；补充常用别名，调整属性提示
+- 调整 [标签识别](../function/images/img_deeper.md#tag识别) 的结果图
 
 ### 2026-11-23
 
 - 以下东方小游戏新增个人战绩查询：
   - [猜东方角色](../function/touhou/touhou_character_guess.md#我的战绩)、[猜符卡](../function/touhou/touhou_spellcard_guess.md#我的战绩)、[猜剪影、猜 ZUN 绘](../function/touhou/touhou_guess.md#我的战绩)、[原曲认知与知识问答](../function/touhou/touhou_quiz.md#我的战绩)
 - 完善 [原曲认知帮助](../function/touhou/touhou_quiz.md#原曲认知帮助)：补充普通模式四选一、困难模式猜曲名，以及组合多个出题范围的说明
-- 优化 [Wordle](../function/play/wordle.md)、[词影](../function/play/ciying.md)、[数迹](../function/play/numberle.md) 和 [猜谜语](../function/play/riddle.md) 的开局、作答与结束提示
-- 统一 [MC 猜谜](../function/play/mcdle.md#多变种条目) 的部分方块归类
+- 优化 [Wordle](../function/games/wordle.md)、[词影](../function/games/ciying.md)、[数迹](../function/games/numberle.md) 和 [猜谜语](../function/games/riddle.md) 的开局、作答与结束提示
+- 统一 [MC 猜谜](../function/games/mcdle.md#多变种条目) 的部分方块归类
 
 ### 2026-11-22
 
-- [MC 猜谜](../function/play/mcdle.md#限定版本上限) 支持指定版本上限，例如 `/猜MC方块 1.20` 或 `/猜MC方块 困难 1.20`
-- 优化 [汉兜](../function/play/handle.md)、[Wordle](../function/play/wordle.md) 的提交猜测、提示和结束说明
+- [MC 猜谜](../function/games/mcdle.md#限定版本上限) 支持指定版本上限，例如 `/猜MC方块 1.20` 或 `/猜MC方块 困难 1.20`
+- 优化 [汉兜](../function/games/handle.md)、[Wordle](../function/games/wordle.md) 的提交猜测、提示和结束说明
 
 ### 2026-11-21
 
@@ -40,19 +40,19 @@ icon: clock
 
 ### 2026-11-20
 
-- 更新 [今日运势](../function/play/today_luck.md)：新增对应吉凶的短评，以及两项「宜」和两项「忌」，不再显示随机符卡
+- 更新 [今日运势](../function/fortune/today_luck.md)：新增对应吉凶的短评，以及两项「宜」和两项「忌」，不再显示随机符卡
 
 ### 2026-11-19
 
 - 修复 [随机东方图](../function/touhou/random_touhou.md) 在 QQ 官方平台上部分图片无法显示的问题
-- 修正 [猜原神](../function/play/genshin_character_guess.md#提交猜测) 的一些易混名称匹配
+- 修正 [猜原神](../function/games/genshin_character_guess.md#提交猜测) 的一些易混名称匹配
 
 ### 2026-11-18
 
-- 新增 [尖塔塔罗牌](../function/play/tarot.md#抽尖塔罗牌)：
+- 新增 [尖塔塔罗牌](../function/fortune/tarot.md#抽尖塔罗牌)：
   - 使用 `/抽尖塔罗牌` 从二代的 22 张塔罗牌中等概率抽取一张，展示名称和基础卡面
   - 支持点击的平台可以打开卡牌详情或「再抽一次」；尖塔主菜单、二代菜单和占卜菜单也加入入口
-- 更新 [今日猪猪](../function/play/today_pig.md)：新增牛马猪、写代码猪、侦探猪等 **33 种猪猪**，补充对应图片与解读，并调整猪币的介绍
+- 更新 [今日猪猪](../function/daily/today_pig.md)：新增牛马猪、写代码猪、侦探猪等 **33 种猪猪**，补充对应图片与解读，并调整猪币的介绍
 - 完善 [禁言](../function/admin/group_action.md) 的时长校验
 
 ### 2026-11-15
@@ -64,11 +64,11 @@ icon: clock
   - 「疯狂科学」的 9 种组合现在各有基础／升级卡面；用 `/塔二查卡 疯狂科学` 选择具体组合，也可从「打造时间」事件选项进入
 - 更新 [百橙混合器](../function/query/orange_juice.md#查任意日期混合器)：`/查百橙混合器` 可填写数字，负数查前 n 期、正数查后 n 期，`0` 查当前一期；仍支持按日期查询
 - 补充常用指令别名：
-  - [今日发言排行](../function/play/group_social.md#今日发言排行)：`/今日发言`
-  - [MC 猜谜](../function/play/mcdle.md#玩法帮助)：`/MC猜谜` 打开玩法帮助与菜单
-  - [宝可梦猜剪影](../function/play/pokemon_silhouette.md)：`/猜宝可梦剪影 (世代)` 开局
-  - [塔罗牌阵列表](../function/play/tarot.md#塔罗牌阵列表)：`/塔罗牌阵` 查看可用牌阵；抽牌阵仍使用 `/抽塔罗牌阵 (牌阵名称)`
-- 修正 [MC 猜谜](../function/play/mcdle.md) 中平滑石头、平滑石英块、铜链、石砖和收纳袋的加入版本线索
+  - [今日发言排行](../function/daily/group_social.md#今日发言排行)：`/今日发言`
+  - [MC 猜谜](../function/games/mcdle.md#玩法帮助)：`/MC猜谜` 打开玩法帮助与菜单
+  - [宝可梦猜剪影](../function/games/pokemon_silhouette.md)：`/猜宝可梦剪影 (世代)` 开局
+  - [塔罗牌阵列表](../function/fortune/tarot.md#塔罗牌阵列表)：`/塔罗牌阵` 查看可用牌阵；抽牌阵仍使用 `/抽塔罗牌阵 (牌阵名称)`
+- 修正 [MC 猜谜](../function/games/mcdle.md) 中平滑石头、平滑石英块、铜链、石砖和收纳袋的加入版本线索
 
 ### 2026-11-14
 
@@ -78,51 +78,51 @@ icon: clock
 
 ### 2026-11-13
 
-- 新增 [猜塔卡牌](../function/play/sts_card_guess.md)：
+- 新增 [猜塔卡牌](../function/games/sts_card_guess.md)：
   - 使用 `/猜塔` 开局、`/我猜塔是 卡名` 提交猜测，从两代混合卡牌的八项线索里找答案，每局共 8 次有效猜测机会
   - 八项全部匹配即可获胜，支持基础／升级卡与合并题，终局揭晓答案；用 `/猜塔战绩` 查看个人成绩
 - 更新 [杀戮尖塔图鉴](../function/query/sts.md)：更新 v0.113.0 最新版本数据
 
 ### 2026-11-11
 
-- 新增 [猜鸣潮](../function/play/wuthering_waves_character_guess.md)：
+- 新增 [猜鸣潮](../function/games/wuthering_waves_character_guess.md)：
   - 使用 `/猜鸣潮` 开局、`/我猜鸣潮是 共鸣者名` 提交猜测，每局共 8 次有效猜测机会，根据星级、属性、武器、性别、定位和战斗特性找答案
   - 支持已收录的别名和英文名，漂泊者按属性分别猜测；可以与群友合作，也可以私聊，个人战绩独立记录
 - 修复 [东方同人音乐](../function/touhou/touhou_music.md#查原曲同人) 查询遇到失效歌曲时直接中断的问题，会尝试其他曲目；暂时无法查询时给出重试提示
 
 ### 2026-11-09
 
-- 新增 [猜 BA 学生](../function/play/blue_archive_student_guess.md)：
+- 新增 [猜 BA 学生](../function/games/blue_archive_student_guess.md)：
   - 使用 `/猜ba学生` 开局、`/我猜ba学生是 学生名` 提交猜测，每局共 6 次有效猜测机会，根据学校、战术角色、攻击类型、武器、EX 费用和实装顺序找答案
   - 可选日服、国际服或国服，默认国服；不同服装分别猜测，支持常用名称与服装别名，终局展示立绘并记录个人战绩
-- 优化 [搜歌列表](../function/useful/ncm_plugin.md#搜歌与翻页)：过长的歌名和歌手信息会缩略显示，列表更好读，仍可按歌曲 ID 点歌
+- 优化 [搜歌列表](../function/entertainment/ncm_plugin.md#搜歌与翻页)：过长的歌名和歌手信息会缩略显示，列表更好读，仍可按歌曲 ID 点歌
 
 ### 2026-11-08
 
-- [猜干员](../function/play/arkguesser.md#兔头模式) 新增兔头模式：使用 `/猜干员 兔头`，从满级攻击、生命、防御、法抗、攻击间隔等战斗线索中推理；可以指定星级范围，两种模式分别记录战绩，并改进名称匹配
-- [猜宝可梦](../function/play/pokemonle.md#选择世代) 支持指定 1～9 世代或连续范围，例如 `/猜宝可梦 1-3`；范围只限制答案和开局示例，重开按钮会沿用本局范围
-- 更新 [猜洛克精灵](../function/play/rocole.md)：补充 S5 精灵，完善形态分类、图鉴编号和常用名称
-- 修复 [塔罗牌阵](../function/play/tarot.md#抽塔罗牌阵)：改为从完整牌库抽取，同一牌阵不重复抽到同一张牌，也不再局限于单一牌类
+- [猜干员](../function/games/arkguesser.md#兔头模式) 新增兔头模式：使用 `/猜干员 兔头`，从满级攻击、生命、防御、法抗、攻击间隔等战斗线索中推理；可以指定星级范围，两种模式分别记录战绩，并改进名称匹配
+- [猜宝可梦](../function/games/pokemonle.md#选择世代) 支持指定 1～9 世代或连续范围，例如 `/猜宝可梦 1-3`；范围只限制答案和开局示例，重开按钮会沿用本局范围
+- 更新 [猜洛克精灵](../function/games/rocole.md)：补充 S5 精灵，完善形态分类、图鉴编号和常用名称
+- 修复 [塔罗牌阵](../function/fortune/tarot.md#抽塔罗牌阵)：改为从完整牌库抽取，同一牌阵不重复抽到同一张牌，也不再局限于单一牌类
 - 完善 [尖塔事件查询](../function/query/sts.md#查询事件)：支持更多旧名和常见别称，查名称与按描述／效果搜索的提示更清楚
 
 ### 2026-11-07
 
 - 更新 [帮助菜单](../function/#聊天内菜单)：按用途重新分组，新增互动游戏、运势占卜、资料查询等分类，保留原有菜单入口，常用功能更容易找到
-- 统一 [猜原神](../function/play/genshin_character_guess.md)、[猜宝可梦](../function/play/pokemonle.md)、[猜干员](../function/play/arkguesser.md)、[猜洛克](../function/play/rocole.md) 和 [MC 猜谜](../function/play/mcdle.md) 的反馈图状态角标，用 `✓`、`≈`、`×` 辅助区分匹配情况，方便色障人士区分线索结果
+- 统一 [猜原神](../function/games/genshin_character_guess.md)、[猜宝可梦](../function/games/pokemonle.md)、[猜干员](../function/games/arkguesser.md)、[猜洛克](../function/games/rocole.md) 和 [MC 猜谜](../function/games/mcdle.md) 的反馈图状态角标，用 `✓`、`≈`、`×` 辅助区分匹配情况，方便色障人士区分线索结果
 - 更新 [尖塔排行榜](../function/query/sts.md#二代统计与排行榜)：补充卡牌小图与遗物图标，二代排行统一推荐 `/塔二排行菜单` 等前缀，原有 `/尖塔`、`/sts` 写法仍可使用
-- 增强 [这是什么？](../function/useful/zssm_llm.md)：必要时结合联网检索补充近期信息与背景，文字、图文和网页解释更聚焦核心内容
-- [随机表情包](../function/img/random_meme.md) 的普通分类命令不再要求前置斜杠，例如直接发送 `随机doro` 也可以抽取
-- 修复部分猜谜与 [吃喝推荐](../function/play/what2eat.md) 的文本和图片展示问题
+- 增强 [这是什么？](../function/query/zssm_llm.md)：必要时结合联网检索补充近期信息与背景，文字、图文和网页解释更聚焦核心内容
+- [随机表情包](../function/images/random_meme.md) 的普通分类命令不再要求前置斜杠，例如直接发送 `随机doro` 也可以抽取
+- 修复部分猜谜与 [吃喝推荐](../function/daily/what2eat.md) 的文本和图片展示问题
 
 ### 2026-11-06
 
 - 修复 [猜 ZUN 绘](../function/touhou/touhou_guess.md#猜zun绘) 的部分答案立绘与题图表情不一致的问题
-- 更新 [今日猪猪](../function/play/today_pig.md)：优化「猪卖萌」的动图
+- 更新 [今日猪猪](../function/daily/today_pig.md)：优化「猪卖萌」的动图
 
 ### 2026-11-05
 
-- 更新 [随机表情包](../function/img/random_meme.md)：随机表情包改为十连
-- 更新 [今日猪猪](../function/play/today_pig.md#猪猪详情)：
+- 更新 [随机表情包](../function/images/random_meme.md)：随机表情包改为十连
+- 更新 [今日猪猪](../function/daily/today_pig.md#猪猪详情)：
   - 新增 `/猪猪详情 [名称]`，可查看已拥有猪猪的图片、介绍、等级、累计获得次数和首次获得日期
   - 支持点击的平台可从今日猪猪的名称进入详情，也可从猪圈打开查询入口
 - 新增 [东方本命角色测试](https://www.hifuu.club/favorite/) 入口，可从「其他玩具」菜单打开，看看哪位幻想乡住民最合你的心意吧～
@@ -130,39 +130,39 @@ icon: clock
 
 ### 2026-11-04
 
-- 更新 [随机表情包](../function/img/random_meme.md)：新增「大肥鱼」，使用 `/随机大肥鱼` 把它叫出来吧
+- 更新 [随机表情包](../function/images/random_meme.md)：新增「大肥鱼」，使用 `/随机大肥鱼` 把它叫出来吧
 
 ### 2026-11-03
 
-- 新增 [猜原神角色](../function/play/genshin_character_guess.md)：
+- 新增 [猜原神角色](../function/games/genshin_character_guess.md)：
   - 使用 `/猜原神` 开局、`/我猜原神是 角色名` 提交猜测，顺着七项属性线索找出角色，每局共 10 次有效猜测机会
   - 正式名字、已收录的别名和相近写法都可以试试；无效、歧义和重复猜测不扣次数
   - 使用 `/结束猜原神` 揭晓答案、`/猜原神战绩` 查看个人战绩；可以叫上群友一起猜，也可以私聊单人游玩
 
 ### 2026-11-02
 
-- 新增 [明日方舟猜干员](../function/play/arkguesser.md)：
+- 新增 [明日方舟猜干员](../function/games/arkguesser.md)：
   - 使用 `/猜干员` 开局、`/我猜干员是 干员名` 提交猜测，从职业、星级、身高、种族等九项线索里找答案，每局共 10 次机会
   - 默认从四至六星干员中出题，也可以用 `/猜干员 5`、`/猜干员 4-6` 等指令选择星级范围；正式名称和已收录的别名都能用
   - 使用 `/结束猜干员` 揭晓答案，或用 `/猜干员战绩` 看看自己的战绩
 - 继续补充 [东方角色别名](../function/touhou/#角色名与别名)，也给 [东方音乐](../function/touhou/touhou_music.md) 添了新曲和曲名别名
-- 优化 [这是什么？](../function/useful/zssm_llm.md) 的图片识别响应
+- 优化 [这是什么？](../function/query/zssm_llm.md) 的图片识别响应
 
 ### 2026-11-01
 
-- 更新 [网易云音乐功能](../function/useful/ncm_plugin.md)：
+- 更新 [网易云音乐功能](../function/entertainment/ncm_plugin.md)：
   - 新增 `/搜歌 关键词`，每页显示 10 首歌曲，用 `/搜歌 关键词*页码` 继续翻翻
   - 新增 `/点歌 ID:歌曲ID`，可以直接按歌曲 ID 点歌；搜索结果也准备了对应的点歌入口
 
 ### 2026-10-30
 
-- 更新 [今天吃什么／喝什么](../function/play/what2eat.md)：
+- 更新 [今天吃什么／喝什么](../function/daily/what2eat.md)：
   - 补齐菜品、饮品配图，修好部分图片不显示或尺寸不对的问题
   - 精简部分条目，也换掉了一些不合适的配图
 
 ### 2026-10-24
 
-- 新增 [宝可梦猜剪影](../function/play/pokemon_silhouette.md)：
+- 新增 [宝可梦猜剪影](../function/games/pokemon_silhouette.md)：
   - 使用 `/宝可梦猜剪影` 开局，也可以用 `/宝可梦猜剪影 第一世代` 等指令挑选世代
   - 使用 `/我猜宝可梦剪影是 名称` 提交猜测，支持中英日文名称、别名与模糊匹配；不限制猜测次数和时间，慢慢认就好
   - 使用 `/宝可梦猜剪影提示` 逐步获取世代、属性线索，`/结束宝可梦猜剪影` 揭晓答案，`/宝可梦猜剪影战绩` 查看个人战绩
@@ -173,31 +173,31 @@ icon: clock
 
 ### 2026-10-23
 
-- 更新 [MC 猜谜](../function/play/mcdle.md)：反馈图在红黄绿配色之外增加状态符号，方便色障人士区分线索结果，并优化出图速度
+- 更新 [MC 猜谜](../function/games/mcdle.md)：反馈图在红黄绿配色之外增加状态符号，方便色障人士区分线索结果，并优化出图速度
 - 修复 KOOK 平台部分消息发送异常的问题
 
 ### 2026-10-19
 
-- 更新 [MC 猜谜](../function/play/mcdle.md)：修正部分生物、方块和物品属性，完善工具、获取方式等线索，也补充了英文、ID 与繁体名称匹配
+- 更新 [MC 猜谜](../function/games/mcdle.md)：修正部分生物、方块和物品属性，完善工具、获取方式等线索，也补充了英文、ID 与繁体名称匹配
 
 ### 2026-10-18
 
-- 新增 [猜洛克精灵](../function/play/rocole.md)：
+- 新增 [猜洛克精灵](../function/games/rocole.md)：
   - 使用 `/猜洛克` 开局、`/我猜洛克是 精灵名` 提交猜测，顺着七项属性线索找出精灵，每局共 10 次机会
   - 默认从基础形态里出题，也可以用 `/猜洛克 全形态` 挑战全部形态；支持形态名、外号、拼音与模糊匹配
   - 使用 `/结束猜洛克` 揭晓答案，`/猜洛克战绩` 查看个人战绩；可以和群友一起猜，也可以私聊单人游玩
 
 ### 2026-10-16
 
-- 更新 [MC 猜谜](../function/play/mcdle.md) 题库：补充 26.3 版本内容、生物与唱片别名，也修正了部分条目和名称匹配
+- 更新 [MC 猜谜](../function/games/mcdle.md) 题库：补充 26.3 版本内容、生物与唱片别名，也修正了部分条目和名称匹配
 
 ### 2026-10-15
 
-- 修正 [MC 猜谜](../function/play/mcdle.md) 中海龟壳的名称匹配，也把识别图鉴的显示样式收拾得清爽一些
+- 修正 [MC 猜谜](../function/games/mcdle.md) 中海龟壳的名称匹配，也把识别图鉴的显示样式收拾得清爽一些
 
 ### 2026-10-12
 
-- 更新 [MC 猜谜](../function/play/mcdle.md#困难模式)：
+- 更新 [MC 猜谜](../function/games/mcdle.md#困难模式)：
   - 新增生物、方块和物品困难模式，使用 `/猜MC生物困难`、`/猜MC方块困难`、`/猜MC物品困难` 开局
   - 困难局整局共 10 次有效猜测机会，群友们共用次数；普通模式仍不限制猜测次数，可以慢慢猜
   - `/猜MC战绩` 新增困难模式参与局数与胜场统计，看看自己挑战得怎么样吧
@@ -211,7 +211,7 @@ icon: clock
 
 ### 2026-10-08
 
-- 修复 [BanG Dream! 表情](../function/img/stickers.md) 默认字号过小的问题，不指定字号时的文字更加清晰
+- 修复 [BanG Dream! 表情](../function/images/stickers.md) 默认字号过小的问题，不指定字号时的文字更加清晰
 - 扩充 [东方角色别名](../function/touhou/#角色名与别名)，补充日文缩写写法，适用于角色百科、猜东方角色、随机东方图和东方表情包等东方功能
 
 ### 2026-10-07
@@ -221,7 +221,7 @@ icon: clock
 
 ### 2026-10-06
 
-- 更新 [贴纸表情包生成器](../function/img/stickers.md)：
+- 更新 [贴纸表情包生成器](../function/images/stickers.md)：
   - 新增 62 张 BanG Dream! 表情底图，使用 `/bang表情` 进入交互制作，`/bang表情列表` 查看角色与表情 ID，也支持像 PJSK 表情一样通过命令指定文字和样式
   - 优化表情生成与列表加载速度，改善文字自动缩放和参数错误提示
 - 修复 [杀戮尖塔图鉴](../function/query/sts.md) 中二代卡牌与遗物统计可能无法正常显示的问题
@@ -237,19 +237,19 @@ icon: clock
 
 ### 2026-10-04
 
-- 优化 [Wordle猜单词](../function/play/wordle.md)、[汉兜](../function/play/handle.md) 和 [数迹](../function/play/numberle.md) 的出图速度
+- 优化 [Wordle猜单词](../function/games/wordle.md)、[汉兜](../function/games/handle.md) 和 [数迹](../function/games/numberle.md) 的出图速度
 
 ### 2026-10-03
 
-- 更新 [MC 猜谜](../function/play/mcdle.md)：
+- 更新 [MC 猜谜](../function/games/mcdle.md)：
   - 新增生物、方块、物品识别图鉴，使用 `/猜MC生物图鉴`、`/猜MC方块图鉴`、`/猜MC物品图鉴` 查看收集进度，支持翻页
   - 猜对后自动收录，首次识别会给出提示；图鉴从本次更新后开始累计，历史胜场不补录
   - 修复出图或消息发送失败时可能漏记胜场的问题
-- 更新 [PJSK 猜卡面](../function/play/pjsk_guess_card.md)：
+- 更新 [PJSK 猜卡面](../function/games/pjsk_guess_card.md)：
   - 长条截取题型调整为三条或四条
   - 补充角色别名，修复镜音铃、镜音连等相近角色名可能被误判为正确答案的问题
 - 更新 [B站解析](../function/query/bilibili.md)：`b解析` 获取视频直链时，额外提供带弹幕的播放链接
-- 优化 [节假日查询](../function/useful/holiday.md) 的指令匹配，减少普通聊天误触发；查询请使用 `/节假日`、`/放假安排` 等完整指令
+- 优化 [节假日查询](../function/daily/holiday.md) 的指令匹配，减少普通聊天误触发；查询请使用 `/节假日`、`/放假安排` 等完整指令
 
 ### 2026-10-02
 
@@ -257,26 +257,26 @@ icon: clock
 
 ### 2026-10-01
 
-- 更新猜谜游戏战绩：[Wordle猜单词](../function/play/wordle.md)、[汉兜](../function/play/handle.md)、[词影](../function/play/ciying.md)、[猜等式](../function/play/mathle.md)、[数迹](../function/play/numberle.md) 和 [猜宝可梦](../function/play/pokemonle.md) 新增个人战绩统计，可查看胜场、参与局数和活跃天数等等
+- 更新猜谜游戏战绩：[Wordle猜单词](../function/games/wordle.md)、[汉兜](../function/games/handle.md)、[词影](../function/games/ciying.md)、[猜等式](../function/games/mathle.md)、[数迹](../function/games/numberle.md) 和 [猜宝可梦](../function/games/pokemonle.md) 新增个人战绩统计，可查看胜场、参与局数和活跃天数等等
 - 更新 [杀戮尖塔查卡](../function/query/sts.md)：
   - 补充卡牌俗称与别名，优化卡牌详情排版
   - 部分卡牌详情新增相关卡牌、事件关联和特殊卡牌来源；支持跳转查询相关卡牌，不支持按钮的平台会显示对应指令
   - 二代卡牌统计明确区分基础版与升级版，避免混淆
-- 更新 [成语接龙](../function/play/idiom_chain.md)：群聊对局结束时展示本局玩家得分，使用提示词仍不计分
-- 更新 [节假日查询](../function/useful/holiday.md)：明日作息统一使用 `/节假日 明天` 查询，不再使用 `/上班吗`、`/明天上班吗`；优化假期剩余天数、补班和跨年安排的提示，减少重复提醒
+- 更新 [成语接龙](../function/games/idiom_chain.md)：群聊对局结束时展示本局玩家得分，使用提示词仍不计分
+- 更新 [节假日查询](../function/daily/holiday.md)：明日作息统一使用 `/节假日 明天` 查询，不再使用 `/上班吗`、`/明天上班吗`；优化假期剩余天数、补班和跨年安排的提示，减少重复提醒
 - 优化 [猜符卡](../function/touhou/touhou_spellcard_guess.md) 的题图截取，减少缺少弹幕或动作特效、难以辨认的题目
-- 修复 [MC 猜谜](../function/play/mcdle.md) 中「锁链」和「铁链」重复的问题
+- 修复 [MC 猜谜](../function/games/mcdle.md) 中「锁链」和「铁链」重复的问题
 - 优化多款猜谜游戏的提示文案与图文排版
 
 ### 2026-09-30
 
-- 更新 [猜宝可梦](../function/play/pokemonle.md) 开局新增随机猜测示例，方便第一次游玩的玩家上手
+- 更新 [猜宝可梦](../function/games/pokemonle.md) 开局新增随机猜测示例，方便第一次游玩的玩家上手
 - 修复 [B站解析](../function/query/bilibili.md) 无法识别新版 QQ 小程序分享卡片的问题
 - 修复部分语音处理失败的问题
 
 ### 2026-09-29
 
-- 更新 [人生重开](../function/play/remake.md)：
+- 更新 [人生重开](../function/games/remake.md)：
   - 新增 `/人生统计`，查看最高寿命、最佳总评、属性纪录及天赋、事件收集进度
   - 新增 `/人生成就`，查看成就总览，支持按分类、已解锁或未解锁筛选和翻页
   - 对局结束后展示新纪录与收集成果，并优化图片排版；纪录和收集进度从功能上线后累计，历史成绩无法补算
@@ -284,21 +284,21 @@ icon: clock
 
 ### 2026-09-28
 
-- 修复 [图片处理](../function/img/img_editor.md) 在引用图片、补发图片时可能报错或误取消的问题
-- 修复 [以图搜图](../function/img/img_search.md) 中 Yandex 搜图不可用的问题，无搜索结果时会给出提示
-- 修正 [人生重开](../function/play/remake.md)「贪婪」天赋的效果与提示
+- 修复 [图片处理](../function/images/img_editor.md) 在引用图片、补发图片时可能报错或误取消的问题
+- 修复 [以图搜图](../function/images/img_search.md) 中 Yandex 搜图不可用的问题，无搜索结果时会给出提示
+- 修正 [人生重开](../function/games/remake.md)「贪婪」天赋的效果与提示
 
 ### 2026-09-26
 
-- 新增 [猜宝可梦](../function/play/pokemonle.md)：使用 `/猜宝可梦` 开局，在 8 次机会内根据属性、种族值、世代、特性等线索猜出答案，支持查看个人战绩
-- 新增 [PJSK 猜卡面](../function/play/pjsk_guess_card.md)：从模糊、打乱、切割或局部截取的三星、四星卡面中猜角色，支持国服与日服题库，以及个人积分和战绩
-- 新增 [节假日查询与提醒](../function/useful/holiday.md)：
+- 新增 [猜宝可梦](../function/games/pokemonle.md)：使用 `/猜宝可梦` 开局，在 8 次机会内根据属性、种族值、世代、特性等线索猜出答案，支持查看个人战绩
+- 新增 [PJSK 猜卡面](../function/games/pjsk_guess_card.md)：从模糊、打乱、切割或局部截取的三星、四星卡面中猜角色，支持国服与日服题库，以及个人积分和战绩
+- 新增 [节假日查询与提醒](../function/daily/holiday.md)：
   - `/节假日` 查看最近假期与放假倒计时，`/节假日 [日期]` 查询指定日期作息，`/放假安排 (年份)` 查看全年放假和调休安排
   - 群内可通过 `开启任务 节假日提醒` 订阅每天的假期与明日作息提醒
 - [杀戮尖塔查卡](../function/query/sts.md) 扩展至一代与二代：`/尖塔查卡`、`/尖塔搜卡` 可查询两代卡牌，也可用 `/塔一查卡`、`/塔二查卡` 等指令限定代数；统计与排行榜仍仅提供二代数据
 - 更新 [云梦都相关](../function/touhou/yunmengdu.md)：`/mc绑定` 现在可在任意云梦都 QQ 群使用，不再限定单个服务器群
-- 更新 [MC 猜谜](../function/play/mcdle.md)：生物模式将鲑鱼、热带鱼合并为「鱼」，避免难以区分的重复答案
-- 下线 [群日程提醒](../function/useful/schedule_reminder.md)，不再提供导入日历、添加日程及日程查询等功能
+- 更新 [MC 猜谜](../function/games/mcdle.md)：生物模式将鲑鱼、热带鱼合并为「鱼」，避免难以区分的重复答案
+- 下线 [群日程提醒](../function/daily/archive/schedule_reminder.md)，不再提供导入日历、添加日程及日程查询等功能
 
 ### 2026-09-25
 
@@ -310,7 +310,7 @@ icon: clock
 
 ### 2026-09-16
 
-- 更新 [人生重开](../function/play/remake.md)：更新优化事件与天赋数据，修正部分天赋效果和随机属性分配
+- 更新 [人生重开](../function/games/remake.md)：更新优化事件与天赋数据，修正部分天赋效果和随机属性分配
 
 ### 2026-09-14
 
@@ -332,8 +332,8 @@ icon: clock
 
 ### 2026-09-01
 
-- 更新 [化学工具](../function/useful/chemical.md)：优化方程式配平，支持常见方程式、离子和电子的表示方式；暂不支持 QQ 官方机器人
-- 更新 [MC 猜谜](../function/play/mcdle.md)：新增紫水晶母岩、铜栏杆、矛、鹦鹉螺铠及相关变体
+- 更新 [化学工具](../function/query/chemical.md)：优化方程式配平，支持常见方程式、离子和电子的表示方式；暂不支持 QQ 官方机器人
+- 更新 [MC 猜谜](../function/games/mcdle.md)：新增紫水晶母岩、铜栏杆、矛、鹦鹉螺铠及相关变体
 
 ### 2026-08-31
 

@@ -108,10 +108,9 @@ export default hopeTheme({
       lazyLoading: true,
     },
 
+    // 旧地址由各页面的 redirectFrom 生成跳转页，目标沿用实际路由。
     redirect: {
-      config: {
-        "/function/img/pjsk.md": "/function/img/stickers.md",
-      }
+      switchLocale: false,
     },
 
     icon: {

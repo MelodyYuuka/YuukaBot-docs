@@ -1,5 +1,6 @@
 import { defineUserConfig } from "vuepress";
 import theme from "./theme.js";
+import { functionRedirectRoutes } from "./config/function-redirects.js";
 import { siteDescription } from "./site.js";
 import { removeHtmlExtensionPlugin } from 'vuepress-plugin-remove-html-extension';
 import { baiduAnalyticsPlugin } from '@vuepress/plugin-baidu-analytics';
@@ -25,6 +26,7 @@ export default defineUserConfig({
       id: "7a0d3a4e8454cc167b63e7dc1de54488"
     }),
     removeHtmlExtensionPlugin(),
+    functionRedirectRoutes,
   ],
   clientConfigFile: path.resolve(__dirname, "./client.ts"),
 });

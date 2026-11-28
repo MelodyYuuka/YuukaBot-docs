@@ -8,7 +8,7 @@
 
 ## 中文写作排版风格指南
 
-### [**CJK**](../glossary.md#CJK) 与 [**西文**](../glossary.md#西文) 之间一律插入一个空格
+### [**CJK**](../glossary.md#cjk) 与 [**西文**](../glossary.md#西文) 之间一律插入一个空格
 
 ```diff:no-line-numbers
 - 在Python中，我们使用class关键字来声明类。
@@ -46,7 +46,7 @@
 + 他有一台 Mac。
 ```
 
-### CJK与 [**西文符号**](../glossary.md#西文符号) 之间加空格
+### CJK与 [**西文符号**](../glossary.md#西文标点) 之间加空格
 
 ```diff:no-line-numbers
 - 很多人都在学习 C++这门语言。

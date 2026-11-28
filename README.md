@@ -43,6 +43,17 @@ pnpm docs:dev
 
 在 `docs/` 目录运行 `pnpm docs:build` 构建网站。
 
+## 功能分类与旧链接
+
+功能按整篇文档归类。八类的名称、顺序和功能入口维护在 `docs/src/.vuepress/config/functions.ts`，侧栏和分类页共用该清单；跨分类入口也指向整篇文档，不拆分单条指令。
+
+- 新增功能页后，将它加入相应分类的 `sections`。尚未开放的功能通过 `note` 标注状态。
+- 已下线功能放在所属分类的 `archive/`，通过 `archived` 显示在分类页底部的折叠区，保留正文中的下线说明。
+- 移动页面时，将旧网址加入新页面的 `redirectFrom`，并更新站内链接。旧别名直接指向最终页面，避免多次跳转。静态跳转页和站内路由都从该字段生成，搜索旧索引也能打开新页面。
+- 重定向插件使用 `switchLocale: false` 显式启用；主题会把空配置 `redirect: {}` 视为关闭插件。`redirectFrom` 以实际页面路由为目标，兼容站点的无后缀网址。
+
+完成分类或地址修改后，在 `docs/` 下运行 `pnpm docs:build --clean-temp --clean-cache`，再运行 `pnpm docs:check`。检查覆盖功能归属、站内链接、正文锚点、旧址跳转、canonical 和 sitemap；页面移动还需检查原有正文与指令示例是否完整。
+
 ## 反馈问题
 
 欢迎在 [云梦都Q群](https://qm.qq.com/q/yStfCAz2r8) 或 [issue](https://github.com/MelodyYuuka/YuukaBot-docs/issues) 反馈问题
