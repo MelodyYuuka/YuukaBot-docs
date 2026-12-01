@@ -14,6 +14,18 @@ redirectFrom:
 
 支持制作 **PJSK** 和 **BanG Dream!** 贴纸表情包，可以选择底图、添加文字，也可以调整文字的位置、大小、颜色和描边。BanG Dream! 目前提供 62 张底图。
 
+## 交互制作示例
+
+发送：
+
+```text:no-line-numbers
+/pjsk
+```
+
+跟着回复选角色、表情 ID，再填写文字。选底图时可以发 `随机`，中途发 `0` 退出。
+
+BanG Dream! 贴纸用 `/bang表情` 开始，操作相同。
+
 ## 指令
 
 | 功能 | PJSK | BanG Dream! |

@@ -87,6 +87,7 @@ export default sidebar({
       text: '贡献指南',
       collapsible: false,
       children: [
+        '/about/contribute/',
         '/about/contribute/zh_style.md',
         '/about/contribute/md_style.md',
         '/about/contribute/md_grammar.md',

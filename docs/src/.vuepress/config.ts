@@ -27,6 +27,15 @@ export default defineUserConfig({
     }),
     removeHtmlExtensionPlugin(),
     functionRedirectRoutes,
+    {
+      name: "function-page-reading",
+      extendsPage(page) {
+        // 功能页优先显示用法，作者与贡献记录仍可在页尾查看。
+        if (page.filePathRelative?.startsWith("function/")) {
+          page.frontmatter.pageInfo ??= false;
+        }
+      },
+    },
   ],
   clientConfigFile: path.resolve(__dirname, "./client.ts"),
 });

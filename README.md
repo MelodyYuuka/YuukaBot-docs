@@ -24,6 +24,8 @@
 
 ## 完善文档
 
+本地预览与提交步骤见[参与完善文档](docs/src/about/contribute/README.md)。
+
 如果对文档有更多补充或建议, 欢迎提 issue 或 Pull request
 
 ```shell
