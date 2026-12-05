@@ -17,4 +17,4 @@ YuukaBot-v6 相较于 v5 功能更多，交互更简洁，支持多 bot 服务�
 
 ## YuukaBot-v6 是如何工作的 ?
 
-**YuukaBot-v6** 使用 [FastAPI](https://github.com/tiangolo/fastapi) 驱动，基于 Python [asyncio (异步)](https://docs.python.org/3/library/asyncio.html) 编写，为 YuukaBot-v6 的高并发，响应迅速提供了框架基础。
+**YuukaBot-v6** 使用 [Starlette](https://starlette.dev/) 驱动，基于 Python [asyncio (异步)](https://docs.python.org/3/library/asyncio.html) 编写，为 YuukaBot-v6 的高并发，响应迅速提供了框架基础。
