@@ -6,6 +6,55 @@ icon: clock
 
 ## 更新时间线
 
+### 2026-12-13
+
+- [小游戏铜钱奖励](../function/daily/coin_center.md#完成小游戏) 改为按玩法和难度发放。正常结算时，每名有效参与者可得 2～6 文，每天最多 40 文。比如猜炉石标准模式每局 4 文，狂野模式 5 文。
+- [猜泰拉](../function/games/terraria_guess.md#提交猜测) 支持更多别名。猜生物时「猪鲨」指猪龙鱼公爵，猜武器时则会列出它掉落的五件武器。同名生物会标出类别，猜盔甲也可以用套装名选部件
+- 修正 [MC 猜谜](../function/games/mcdle.md) 中骷髅、守卫者、马和僵尸的图标
+
+### 2026-12-12
+
+- [100%鲜橙汁](../function/query/orange_juice.md) 的资料同步至 `3.30.1`。收录姬世和水晶的角色卡、Hyper、表情、语音与 6 项成就，两位角色也可在全局统计中查询。更新部分常规卡与合作模式卡的卡面和效果
+- 优化 [东方猜剪影](../function/touhou/touhou_guess.md#猜剪影)
+
+### 2026-12-11
+
+- 更新 [杀戮尖塔图鉴](../function/query/sts.md)：同步二代 Steam 公测版 `v0.115.0` 的数据
+- 更新 [猜塔卡牌](../function/games/sts_card_guess.md#怎么看线索) 同步二代 Steam 公测版 `v0.115.0` 的数据
+- [猜东方角色](../function/touhou/touhou_character_guess.md) 补充一批角色称号作为别名
+- 优化 [表情包制作](../function/images/img_meme.md) 使用的图像编解码与文字排版
+
+### 2026-12-10
+
+- [今日猪猪](../function/daily/today_pig.md#猪猪十连) 新增 `/猪猪十连`，花 200 文铜钱抓十只
+- [宝可梦猜剪影](../function/games/pokemon_silhouette.md#选择世代) 支持选择题库，例如用 `/宝可梦猜剪影 1-3` 从第一至第三世代抽题。再来一局会沿用当前范围。
+- [猜宝可梦](../function/games/pokemonle.md) 补全部分进化线索，补全部分别名
+- [PJSK 猜卡面](../function/games/pjsk_guess_card.md#玩法帮助) 精简帮助
+
+### 2026-12-09
+
+- [铜钱中心](../function/daily/coin_center.md) 增加小游戏和看视频的奖励说明与进度
+  - 正常完成支持奖励的小游戏，每名有效参与者获 4 文，每天最多 40 文
+  - QQ 官方机器人私聊发送 `/看视频赚铜钱`，每看完一次获 10 文，每天最多 5 次
+- [今日猪猪](../function/daily/today_pig.md#连抽奖励) 显示累计和连续免费抽取天数。连续天数每满 3 天领 20 文、每满 7 天领 60 文。两档同时到达时叠加，如第 21 天可领 80 文
+- [猜塔卡牌](../function/games/sts_card_guess.md#怎么看线索) 补全并精简部分卡牌的关键词、状态词和效果标签
+
+### 2026-12-08
+
+- 新增 [猜泰拉](../function/games/terraria_guess.md)。用 `/猜泰拉 武器`、`/猜泰拉 生物` 或 `/猜泰拉 盔甲` 选择题库，每局 9 次有效猜测机会，线索全绿就算猜中
+- [这是什么？](../function/query/zssm_llm.md#联网补充说明) 可以按需识别图片标签、以图搜图，以及读取检索结果的网页正文
+- 修正 [MC 猜谜](../function/games/mcdle.md#提交猜测) 的部分匹配提示。「部分」遇到「是」或「否」时显示黄色，双方都是「部分」时显示绿色。
+
+### 2026-12-07
+
+- [猜炉石](../function/games/hearthstone_card_guess.md#怎么看线索) 的狂野模式增加所属系列提示，第 5 次有效猜测仍未猜中时显示
+
+### 2026-12-06
+
+- 新增 [恶魔轮盘](../function/games/buckshot_roulette.md)。用 `/轮盘` 打开菜单，在群聊或子频道玩双人对战、四人混战和人机练习，也可以查看战绩、道具熟练度和成就称号
+- [这是什么？](../function/query/zssm_llm.md#解释合并转发的聊天记录) 支持回复合并转发的聊天记录后发送 `zssm` 来解释内容，也可以附上想了解的重点
+- 补充 [MC 猜谜](../function/games/mcdle.md)、[猜干员](../function/games/arkguesser.md) 和 [猜绝区零](../function/games/zenless_zone_zero_guess.md) 的别名，改善部分歧义或错字的匹配
+
 ### 2026-12-04
 
 - 新增 [猜星铁](../function/games/starrail_character_guess.md)：

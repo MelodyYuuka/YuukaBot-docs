@@ -1,5 +1,6 @@
 ---
 redirectFrom:
+  - /function/games/draw_card
   - /function/play/draw_card
 ---
 
@@ -8,6 +9,8 @@ redirectFrom:
 ## 概述
 
 用于模拟各种游戏的抽卡，小抽怡情，大抽伤身~
+
+发送 `/抽卡模拟器` 或 `/抽卡帮助` 打开抽卡菜单，也可以从 `/娱乐菜单` 进入。
 
 ## 指令
 
@@ -38,4 +41,3 @@ redirectFrom:
 - 详情：
 
   公主连结抽卡
-  

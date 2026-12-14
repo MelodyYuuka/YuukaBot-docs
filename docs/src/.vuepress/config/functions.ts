@@ -80,6 +80,7 @@ export const functionCategories: FunctionCategory[] = [
           { text: "每日一句", link: "/function/daily/everyday_en" },
           { text: "读懂世界", link: "/function/daily/60s" },
           { text: "今日猪猪", link: "/function/daily/today_pig" },
+          { text: "铜钱中心", link: "/function/daily/coin_center" },
           { text: "今天吃什么", link: "/function/daily/what2eat" },
           { text: "帮你选择", link: "/function/daily/help_choose" },
           { text: "今日运势", link: "/function/fortune/today_luck" },
@@ -126,6 +127,7 @@ export const functionCategories: FunctionCategory[] = [
           { text: "猜塔卡牌", link: "/function/games/sts_card_guess" },
           { text: "猜以撒", link: "/function/games/isaac_guess" },
           { text: "猜炉石", link: "/function/games/hearthstone_card_guess" },
+          { text: "猜泰拉", link: "/function/games/terraria_guess" },
         ],
       },
       {
@@ -147,7 +149,7 @@ export const functionCategories: FunctionCategory[] = [
         title: "其他玩法",
         items: [
           { text: "扫雷", link: "/function/games/minesweeper" },
-          { text: "抽卡模拟器", link: "/function/games/draw_card" },
+          { text: "恶魔轮盘", link: "/function/games/buckshot_roulette" },
           { text: "人生重开模拟器", link: "/function/games/remake" },
           { text: "骰子相关", link: "/function/games/dice" },
           { text: "幻想系统", link: "/function/games/fantasy", note: "尚未开放" },
@@ -248,8 +250,9 @@ export const functionCategories: FunctionCategory[] = [
         ],
       },
       {
-        title: "聊天",
+        title: "抽卡与聊天",
         items: [
+          { text: "抽卡模拟器", link: "/function/entertainment/draw_card" },
           { text: "AI 聊天", link: "/function/entertainment/chatai", note: "尚未开放" },
         ],
       },
