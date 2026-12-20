@@ -5,8 +5,8 @@ redirectFrom:
 
 # 骰子相关
 
-:::warning
-由于腾讯的要求，本功能在 `QQ官方` 平台上暂不可用。
+:::info
+骰子功能请前往[妖梦](https://qun.qq.com/qunpro/robot/qunshare?robot_uin=2854208350)使用。
 :::
 
 骰子功能可以用来进行普通掷骰、CoC 百分骰检定、奖励骰与惩罚骰检定，也支持多轮投掷、D&D 优势/劣势和 Fate 骰等常见写法。

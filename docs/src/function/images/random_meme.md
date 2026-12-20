@@ -71,6 +71,7 @@ redirectFrom:
 | /随机柴犬<br/>/随机doge<br/>/随机cheems             | ![doge =200x](/images/random_meme/doge.webp )                 | 柴犬表情包         |
 | /随机超时空辉夜姬<br/>/随机辉夜姬<br/>/随机辉夜     | ![kaguya =200x](/images/random_meme/kaguya.webp )             | 辉夜姬表情包       |
 | /随机呆猫<br/>/随机艾露猫                           | ![felyne =200x](/images/random_meme/felyne.webp )             | 呆猫表情包         |
+| /随机梵·醺儿<br/>/随机梵醺儿<br/>/随机醺儿<br/>/随机酒鬼女神<br/>/随机酒诡 | ![梵·醺儿 =200x](/images/random_meme/femme_soule.webp ) | 梵·醺儿表情包 |
 | /随机大肥鱼<br/>/随机deepseek                       | ![deepseek =200x](/images/random_meme/deepseek.webp )         | 大肥鱼表情包       |
 
 ### /随机分类表情包

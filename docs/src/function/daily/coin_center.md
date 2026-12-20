@@ -9,50 +9,70 @@ description: 查看铜钱余额，了解抽猪猪、小游戏和看视频的奖�
 | 获取方式 | 铜钱奖励 |
 | --- | --- |
 | 连续免费抽猪猪 | 连续天数每逢 3 的倍数送 20 文，每逢 7 的倍数送 60 文。两个奖励可叠加 |
-| [完成小游戏](#完成小游戏) | 每名有效参与者每局 2～6 文，每天最多 40 文 |
-| [QQ 官方机器人私聊看视频](#看视频赚铜钱) | 每天最多收到 5 条视频，每看完一条得 10 文 |
+| [完成小游戏](#完成小游戏) | 按玩法、难度和胜负奖励 2～6 文，每天最多 40 文 |
+| [私聊看视频赚铜钱](#看视频赚铜钱) | 每天最多收到 5 条视频，每看完一条得 10 文 |
 
 抽猪和视频的次数、小游戏的每日额度都按北京时间计算。绑定到同一账户的账号共用余额与每日额度，视频和小游戏各自累计。详见 [跨平台服务](../admin/platform.md)。
 
 ## 完成小游戏
 
-从 `/游戏菜单` 选个喜欢的游戏吧。下列玩法正常结算时，**只要有效参与，赢了输了都能领**。比如和群友一起猜泰拉，只要你提交过有效猜测，最后由别人猜中也有奖励。
+合作猜谜按**整局结果**发奖。比如和群友一起[猜泰拉](../games/terraria_guess.md)，你先猜了一次，后来群友猜中，你们两人都能领 4 文；如果 9 次机会用完也没猜中，每人领 2 文。只开局、看进度或旁观不算参与。
 
-主动结束、以认输收尾、取消或超时作废的对局没有奖励。恶魔轮盘四人局中，提前认输的玩家也领不到本局铜钱。
+不同游戏和群聊共用**每天 40 文**的额度，按本局分出胜负的时间算。**奖励超过剩余额度时，只发剩下的部分。** 比如今天已领 37 文：
 
-不同游戏和群聊共用每天 **40 文**的额度，按本局分出胜负的时间算。接近上限时，单局到账不超过本局奖励，也不超过剩余额度。比如今天已领 37 文，本局奖励 2 文会收到 2 文，奖励 4 文会收到 3 文；之后只剩 1 文时，下一局符合奖励条件仍可领取这 1 文。实际到账金额见结算消息。
+- 本局奖励 2 文，就领 2 文。下一局有奖励时，还能领最后 1 文。
+- 本局奖励 4 文，就领 3 文，今天的额度刚好用完。
+
+主动结束、因认输而结束、取消或超时作废的对局通常不发铜钱；成语接龙是例外，主动结束时至少完成 10 次有效接龙仍可领奖。下表列的是每位有效参与者的奖励，实际到账金额见结算消息。
+
+### 限次猜谜
+
+| 玩法 | 猜中 | 用完机会未猜中 |
+| --- | --- | --- |
+| [猜东方角色](../touhou/touhou_character_guess.md)、[猜星铁](../games/starrail_character_guess.md)、[猜绝区零](../games/zenless_zone_zero_guess.md)、[猜 BA 学生](../games/blue_archive_student_guess.md)、[猜鸣潮](../games/wuthering_waves_character_guess.md)、[猜重返](../games/reverse_1999_character_guess.md)、[猜阴阳师](../games/onmyoji_guess.md) | 3 文 | 2 文 |
+| [PJSK 猜卡面](../games/pjsk_guess_card.md)、[邦邦猜卡面](../games/bandori_guess_card.md) | 3 文 | 2 文 |
+| [猜原神角色](../games/genshin_character_guess.md)、[猜宝可梦](../games/pokemonle.md)、[猜以撒](../games/isaac_guess.md)、[猜泰拉](../games/terraria_guess.md)、[汉兜猜成语](../games/handle.md)、[猜 FGO](../games/fgo_guess.md) | 4 文 | 2 文 |
+| [猜符卡](../touhou/touhou_spellcard_guess.md) | 5 文 | 3 文 |
+| [MC 猜谜](../games/mcdle.md)、[词影猜成语](../games/ciying.md) | 普通 3 文，困难 4 文 | 2 文 |
+| [猜干员](../games/arkguesser.md#选择模式与星级) | 单一星级 3 文，多个星级 4 文 | 2 文 |
+| [猜塔卡牌](../games/sts_card_guess.md#选择玩法) | 只猜塔一或塔二 3 文，混合 4 文 | 2 文 |
+| [猜洛克精灵](../games/rocole.md) | 基础 4 文，全形态 5 文 | 基础 2 文，全形态 3 文 |
+| [猜炉石](../games/hearthstone_card_guess.md) | 标准 4 文，狂野 5 文 | 标准 2 文，狂野 3 文 |
+| [猜游戏王](../games/yugioh_card_guess.md#选择题库) | 精选怪兽 4 文，全部怪兽 5 文 | 精选怪兽 2 文，全部怪兽 3 文 |
+
+### 猜单词、数字和等式
+
+| 玩法 | 全部猜对 | 用完机会未通关 |
+| --- | --- | --- |
+| [Wordle 猜单词](../games/wordle.md) | 3～4 个字母 2 文，5～7 个 3 文，8～10 个 4 文 | 2 文 |
+| [数迹猜数字](../games/numberle.md#铜钱奖励) | 按可猜次数发 2～6 文 | 2 文，解开部分棋盘也一样 |
+| [猜等式](../games/mathle.md#铜钱奖励) | 按棋盘数、题长和难度发 2～6 文 | 按已解开的棋盘数发 2～4 文 |
+
+### 恶魔轮盘
+
+[恶魔轮盘](../games/buckshot_roulette.md#铜钱奖励) 按每个人的胜负分别结算。多人局里提前认输的玩家没有奖励。
+
+| 模式 | 胜者 | 败者 |
+| --- | --- | --- |
+| 人机练习 | 4 文 | 2 文 |
+| 双人对战 | 5 文 | 3 文 |
+| 三、四人混战 | 6 文 | 4 文 |
 
 ### 每局奖励固定的玩法
 
-| 每人每局 | 玩法 |
-| --- | --- |
-| 2 文 | [东方猜剪影、猜 ZUN 绘](../touhou/touhou_guess.md)、[东方知识问答](../touhou/touhou_quiz.md#知识问答)、[宝可梦猜剪影](../games/pokemon_silhouette.md)、[猜谜语](../games/riddle.md)、[emoji 猜成语](../games/emoji_idiom.md)、[谐音梗大作战](../games/word_jokes.md)、[人生重开](../games/remake.md) |
-| 3 文 | [猜东方角色](../touhou/touhou_character_guess.md)、[猜星铁](../games/starrail_character_guess.md)、[猜绝区零](../games/zenless_zone_zero_guess.md)、[猜 BA 学生](../games/blue_archive_student_guess.md)、[猜鸣潮](../games/wuthering_waves_character_guess.md)、[PJSK 猜卡面](../games/pjsk_guess_card.md)、[邦邦猜卡面](../games/bandori_guess_card.md) |
-| 4 文 | [猜原神角色](../games/genshin_character_guess.md)、[猜宝可梦](../games/pokemonle.md)、[猜以撒](../games/isaac_guess.md)、[猜泰拉](../games/terraria_guess.md)、[汉兜猜成语](../games/handle.md) |
-| 5 文 | [猜符卡](../touhou/touhou_spellcard_guess.md) |
-
-### 按模式发放的奖励
-
-| 玩法 | 每人每局 |
-| --- | --- |
-| [原曲认知](../touhou/touhou_quiz.md#原曲认知) | 普通 2 文，困难 4 文 |
-| [MC 猜谜](../games/mcdle.md)、[词影猜成语](../games/ciying.md) | 普通 3 文，困难 4 文 |
-| [猜干员](../games/arkguesser.md#选择模式与星级) | 单一星级 3 文，多个星级 4 文 |
-| [猜塔卡牌](../games/sts_card_guess.md#选择玩法) | 只猜塔一或塔二 3 文，混合 4 文 |
-| [猜洛克精灵](../games/rocole.md) | 基础 4 文，全形态 5 文 |
-| [猜炉石](../games/hearthstone_card_guess.md) | 标准 4 文，狂野 5 文 |
-| [恶魔轮盘](../games/buckshot_roulette.md) | 人机练习 4 文，双人对战 5 文，四人混战 6 文 |
+| 玩法 | 领取条件 | 每人奖励 |
+| --- | --- | --- |
+| [东方知识问答](../touhou/touhou_quiz.md#知识问答)、[普通原曲认知](../touhou/touhou_quiz.md#原曲认知) | 答对、答错都发给作答者 | 2 文 |
+| [困难原曲认知](../touhou/touhou_quiz.md#困难原曲认知) | 有人猜中曲名 | 4 文 |
+| [东方猜剪影、猜 ZUN 绘](../touhou/touhou_guess.md)、[宝可梦猜剪影](../games/pokemon_silhouette.md)、[猜谜语](../games/riddle.md)、[emoji 猜成语](../games/emoji_idiom.md)、[谐音梗大作战](../games/word_jokes.md) | 有人猜中 | 2 文 |
+| [人生重开](../games/remake.md) | 完成一次人生 | 2 文 |
 
 ### 按题目或得分发放的奖励
 
 | 玩法 | 看哪一项 | 2 文 | 3 文 | 4 文 | 5 文 | 6 文 |
 | --- | --- | --- | --- | --- | --- | --- |
-| [Wordle 猜单词](../games/wordle.md) | 字母数 | 3～4 | 5～7 | 8～10 | — | — |
-| [成语接龙](../games/idiom_chain.md#本局得分) | 本局玩家总分 | 0～2 | 3～5 | 6～10 | 11 及以上 | — |
-| [数迹猜数字](../games/numberle.md) | 可猜次数 | 2～4 | 5～6 | 7～9 | 10～14 | 15 及以上 |
+| [成语接龙](../games/idiom_chain.md#本局得分) | 本局有效接龙次数 | 0～8 | 9～17 | 18～32 | 33 及以上 | — |
 | [扫雷](../games/minesweeper.md) | 地雷数 | 1～5 | 6～15 | 16～30 | 31～50 | 51 及以上 |
-
-[猜等式](../games/mathle.md#铜钱奖励) 每局 2～6 文。用完机会仍未通关时按棋盘数发放，全部猜对还有题长和难度加成。
 
 ## 看视频赚铜钱
 
